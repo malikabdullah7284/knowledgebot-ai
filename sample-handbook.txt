@@ -1,0 +1,16 @@
+Acme Company Handbook
+
+Refund Policy
+Customers may request a full refund within 30 days of purchase. Refunds are processed to the original payment method within five business days after the returned item is received.
+
+Shipping
+Shipping is free for orders over 50 dollars. Standard delivery takes three to five business days. Express delivery is available at checkout for an additional fee.
+
+Support Hours
+Our support team is available Monday to Friday, 9am to 5pm Pakistan time. You can reach us by email at support@example.com or through the chat widget on our website.
+
+Warranty
+All products include a two-year warranty covering manufacturing defects. Accidental damage is not covered under the standard warranty, but extended protection plans are available.
+
+Company
+Acme was founded in 2020 and builds software tools for small businesses, including inventory management, invoicing, and customer support automation.
